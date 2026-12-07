@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Aleena 👋</h1>
 
-I'm a Bioinformatics Graduate Student at Northeastern University and A Visiting Graduate Student at Broad Institute of MIT and Harvard (ML4H), with a strong foundation in biochemistry. I'm passionate about bridging wet lab experiments with computational approaches to solve complex biological problems. I'm particularly interested in translational research that leverages computational methods to address biological as well as biomedical/clinical questions.
+I'm a Bioinformatics Graduate Student at Northeastern University and Visiting Graduate Student at Broad Institute of MIT and Harvard (ML4H), with a strong foundation in biochemistry. I'm passionate about bridging wet lab experiments with computational approaches to solve complex biological problems. I'm particularly interested in translational research that leverages computational methods to address biological as well as biomedical/clinical questions.
 
 🔬 Interested in genomics, protein folding, receptor biology, transcriptomics and computational methods for clinical/biomedical questions  
 
